@@ -1,0 +1,6 @@
+{"id": "r1", "question": "How many days to get a refund for unused items?", "relevant_doc_ids": ["refund-policy"], "reference_answer": "within 14 days of purchase"}
+{"id": "r2", "question": "How long does express shipping take?", "relevant_doc_ids": ["shipping-guide"], "reference_answer": "1 business day"}
+{"id": "r3", "question": "Which two-factor authentication is required for staff?", "relevant_doc_ids": ["security-policy"], "reference_answer": "hardware two-factor authentication"}
+{"id": "r4", "question": "How much annual leave do employees accrue?", "relevant_doc_ids": ["leave-policy"], "reference_answer": "20 days"}
+{"id": "r5", "question": "Are digital licences refundable?", "relevant_doc_ids": ["refund-policy"], "reference_answer": "non-refundable once the key is revealed"}
+{"id": "r6", "question": "Do orders before 2 pm ship the same day?", "relevant_doc_ids": ["shipping-guide"], "reference_answer": "ship the same day"}
